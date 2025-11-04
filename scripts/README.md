@@ -73,3 +73,4 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 1. 直接从根目录运行：`py data_analyzer.py`
 2. 或手动复制到scripts/目录并添加路径处理代码
 
+

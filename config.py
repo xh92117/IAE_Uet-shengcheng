@@ -7,8 +7,8 @@ import os
 class Config:
     # ==================== 路径配置 ====================
     # 数据路径
-    IMAGES_DIR = "images"
-    LABELS_DIR = "labels"
+    IMAGES_DIR = "data/images"  # 更新为实际路径
+    LABELS_DIR = "data/labels"  # 更新为实际路径
     CLASSES_FILE = os.path.join(LABELS_DIR, "classes.txt")
     OUTPUT_DIR = "generated"
     
